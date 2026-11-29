@@ -1,0 +1,12 @@
+{
+  "name": "imagine-studio-vercel",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Imagine Studio — serverless build",
+  "dependencies": {
+    
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

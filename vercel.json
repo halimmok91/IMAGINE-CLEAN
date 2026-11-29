@@ -1,0 +1,20 @@
+{
+  "functions": {
+    "api/public/v1/*.js": {
+      "maxDuration": 300,
+      "memory": 1024
+    },
+    "api/admin/*.js": {
+      "maxDuration": 60,
+      "memory": 1024
+    }
+  },
+  "headers": [
+    {
+      "source": "/api/(.*)",
+      "headers": [
+        { "key": "Cache-Control", "value": "no-store" }
+      ]
+    }
+  ]
+}
